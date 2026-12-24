@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+*.local.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Runtime data & logs
+logs/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/preferences.json
+data/temp_audio/
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
